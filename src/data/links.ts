@@ -1,4 +1,4 @@
-export type ReviewLink = {
+hexport type ReviewLink = {
   id: string;
   name: string;
   subtitle: string;
@@ -46,7 +46,7 @@ export const reviewLinks: ReviewLink[] = [
     name: 'פייסבוק',
     subtitle: 'ביקורות בעמוד הפייסבוק',
     emoji: '👍',
-    url: 'https://www.facebook.com/OmechLev/reviews',
+    url: 'https://www.facebook.com/share/1Cpea1wTwk/',
     gradient: 'from-blue-500 to-blue-700',
   },
 ];
