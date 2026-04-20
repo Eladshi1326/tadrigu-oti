@@ -1,4 +1,4 @@
-hexport type ReviewLink = {
+export type ReviewLink = {
   id: string;
   name: string;
   subtitle: string;
